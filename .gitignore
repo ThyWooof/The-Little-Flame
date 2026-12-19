@@ -1,0 +1,15 @@
+# Godot
+game/.godot/
+game/android/
+game/tmp/
+
+# Third-party placeholder assets — local only, do not redistribute
+/game/Assets/*
+!/game/Assets/README.md
+
+# Builds / exports — downloads live on itch.io or GitHub Releases
+/game/APKs/
+/builds/
+*.apk
+*.aab
+*.zip
